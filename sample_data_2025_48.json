@@ -1,0 +1,497 @@
+﻿{
+    "exportDate":  "2026-03-08T00:00:00.000Z",
+    "appVersion":  "1.0.0",
+    "entries":  [
+                    {
+                        "id":  "id_20250105_1",
+                        "date":  "2025-01-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  144.2919,
+                        "astrPriceJpy":  19.48,
+                        "memo":  "定期分",
+                        "createdAt":  "2025-01-05T00:00:00.696Z",
+                        "updatedAt":  "2025-01-05T00:25:00.696Z"
+                    },
+                    {
+                        "id":  "id_20250112_2",
+                        "date":  "2025-01-12",
+                        "category":  "取引所",
+                        "astrAmount":  268.8047,
+                        "astrPriceJpy":  20.1,
+                        "memo":  "週次Claim",
+                        "createdAt":  "2025-01-12T00:00:00.696Z",
+                        "updatedAt":  "2025-01-12T00:25:00.696Z"
+                    },
+                    {
+                        "id":  "id_20250119_3",
+                        "date":  "2025-01-19",
+                        "category":  "その他",
+                        "astrAmount":  113.1203,
+                        "astrPriceJpy":  20.74,
+                        "memo":  "手動確認",
+                        "createdAt":  "2025-01-19T00:00:00.696Z",
+                        "updatedAt":  "2025-01-19T00:25:00.696Z"
+                    },
+                    {
+                        "id":  "id_20250127_4",
+                        "date":  "2025-01-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  362.4256,
+                        "astrPriceJpy":  21.36,
+                        "memo":  "キャンペーン",
+                        "createdAt":  "2025-01-27T00:00:00.697Z",
+                        "updatedAt":  "2025-01-27T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250205_1",
+                        "date":  "2025-02-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  171.5721,
+                        "astrPriceJpy":  20.45,
+                        "memo":  "手動確認",
+                        "createdAt":  "2025-02-05T00:00:00.697Z",
+                        "updatedAt":  "2025-02-05T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250212_2",
+                        "date":  "2025-02-12",
+                        "category":  "取引所",
+                        "astrAmount":  316.2065,
+                        "astrPriceJpy":  21.08,
+                        "memo":  "キャンペーン",
+                        "createdAt":  "2025-02-12T00:00:00.697Z",
+                        "updatedAt":  "2025-02-12T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250219_3",
+                        "date":  "2025-02-19",
+                        "category":  "その他",
+                        "astrAmount":  138.9121,
+                        "astrPriceJpy":  21.72,
+                        "memo":  "高単価日",
+                        "createdAt":  "2025-02-19T00:00:00.697Z",
+                        "updatedAt":  "2025-02-19T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250227_4",
+                        "date":  "2025-02-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  426.9251,
+                        "astrPriceJpy":  22.34,
+                        "memo":  "少額Claim",
+                        "createdAt":  "2025-02-27T00:00:00.697Z",
+                        "updatedAt":  "2025-02-27T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250305_1",
+                        "date":  "2025-03-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  127.673,
+                        "astrPriceJpy":  17.6,
+                        "memo":  "高単価日",
+                        "createdAt":  "2025-03-05T00:00:00.697Z",
+                        "updatedAt":  "2025-03-05T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250312_2",
+                        "date":  "2025-03-12",
+                        "category":  "取引所",
+                        "astrAmount":  229.1377,
+                        "astrPriceJpy":  18.23,
+                        "memo":  "少額Claim",
+                        "createdAt":  "2025-03-12T00:00:00.697Z",
+                        "updatedAt":  "2025-03-12T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250319_3",
+                        "date":  "2025-03-19",
+                        "category":  "その他",
+                        "astrAmount":  115.9831,
+                        "astrPriceJpy":  18.86,
+                        "memo":  "月末調整",
+                        "createdAt":  "2025-03-19T00:00:00.697Z",
+                        "updatedAt":  "2025-03-19T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250327_4",
+                        "date":  "2025-03-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  313.0334,
+                        "astrPriceJpy":  19.49,
+                        "memo":  "臨時追加",
+                        "createdAt":  "2025-03-27T00:00:00.697Z",
+                        "updatedAt":  "2025-03-27T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250405_1",
+                        "date":  "2025-04-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  204.7787,
+                        "astrPriceJpy":  17,
+                        "memo":  "月末調整",
+                        "createdAt":  "2025-04-05T00:00:00.697Z",
+                        "updatedAt":  "2025-04-05T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250412_2",
+                        "date":  "2025-04-12",
+                        "category":  "取引所",
+                        "astrAmount":  370.6689,
+                        "astrPriceJpy":  17.62,
+                        "memo":  "臨時追加",
+                        "createdAt":  "2025-04-12T00:00:00.697Z",
+                        "updatedAt":  "2025-04-12T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250419_3",
+                        "date":  "2025-04-19",
+                        "category":  "その他",
+                        "astrAmount":  175.8796,
+                        "astrPriceJpy":  18.26,
+                        "memo":  "移管後",
+                        "createdAt":  "2025-04-19T00:00:00.697Z",
+                        "updatedAt":  "2025-04-19T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250427_4",
+                        "date":  "2025-04-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  502.4068,
+                        "astrPriceJpy":  18.89,
+                        "memo":  "まとめ受取",
+                        "createdAt":  "2025-04-27T00:00:00.697Z",
+                        "updatedAt":  "2025-04-27T00:25:00.697Z"
+                    },
+                    {
+                        "id":  "id_20250505_1",
+                        "date":  "2025-05-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  165.1504,
+                        "astrPriceJpy":  18.88,
+                        "memo":  "移管後",
+                        "createdAt":  "2025-05-05T00:00:00.698Z",
+                        "updatedAt":  "2025-05-05T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250512_2",
+                        "date":  "2025-05-12",
+                        "category":  "取引所",
+                        "astrAmount":  291.6683,
+                        "astrPriceJpy":  19.51,
+                        "memo":  "まとめ受取",
+                        "createdAt":  "2025-05-12T00:00:00.698Z",
+                        "updatedAt":  "2025-05-12T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250519_3",
+                        "date":  "2025-05-19",
+                        "category":  "その他",
+                        "astrAmount":  155.8738,
+                        "astrPriceJpy":  20.14,
+                        "memo":  "定期分",
+                        "createdAt":  "2025-05-19T00:00:00.698Z",
+                        "updatedAt":  "2025-05-19T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250527_4",
+                        "date":  "2025-05-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  399.2186,
+                        "astrPriceJpy":  20.78,
+                        "memo":  "週次Claim",
+                        "createdAt":  "2025-05-27T00:00:00.698Z",
+                        "updatedAt":  "2025-05-27T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250605_1",
+                        "date":  "2025-06-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  255.0683,
+                        "astrPriceJpy":  15.71,
+                        "memo":  "定期分",
+                        "createdAt":  "2025-06-05T00:00:00.698Z",
+                        "updatedAt":  "2025-06-05T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250612_2",
+                        "date":  "2025-06-12",
+                        "category":  "取引所",
+                        "astrAmount":  985.4042,
+                        "astrPriceJpy":  16.34,
+                        "memo":  "週次Claim",
+                        "createdAt":  "2025-06-12T00:00:00.698Z",
+                        "updatedAt":  "2025-06-12T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250619_3",
+                        "date":  "2025-06-19",
+                        "category":  "その他",
+                        "astrAmount":  224.54,
+                        "astrPriceJpy":  16.98,
+                        "memo":  "手動確認",
+                        "createdAt":  "2025-06-19T00:00:00.698Z",
+                        "updatedAt":  "2025-06-19T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250627_4",
+                        "date":  "2025-06-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  620.7024,
+                        "astrPriceJpy":  17.6,
+                        "memo":  "キャンペーン",
+                        "createdAt":  "2025-06-27T00:00:00.698Z",
+                        "updatedAt":  "2025-06-27T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250705_1",
+                        "date":  "2025-07-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  344.9861,
+                        "astrPriceJpy":  14.78,
+                        "memo":  "手動確認",
+                        "createdAt":  "2025-07-05T00:00:00.698Z",
+                        "updatedAt":  "2025-07-05T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250712_2",
+                        "date":  "2025-07-12",
+                        "category":  "取引所",
+                        "astrAmount":  623.14,
+                        "astrPriceJpy":  15.42,
+                        "memo":  "キャンペーン",
+                        "createdAt":  "2025-07-12T00:00:00.698Z",
+                        "updatedAt":  "2025-07-12T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250719_3",
+                        "date":  "2025-07-19",
+                        "category":  "その他",
+                        "astrAmount":  293.2063,
+                        "astrPriceJpy":  16.05,
+                        "memo":  "高単価日",
+                        "createdAt":  "2025-07-19T00:00:00.698Z",
+                        "updatedAt":  "2025-07-19T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250727_4",
+                        "date":  "2025-07-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  1522.1863,
+                        "astrPriceJpy":  16.68,
+                        "memo":  "少額Claim",
+                        "createdAt":  "2025-07-27T00:00:00.698Z",
+                        "updatedAt":  "2025-07-27T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250805_1",
+                        "date":  "2025-08-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  285.4277,
+                        "astrPriceJpy":  15.72,
+                        "memo":  "高単価日",
+                        "createdAt":  "2025-08-05T00:00:00.698Z",
+                        "updatedAt":  "2025-08-05T00:25:00.698Z"
+                    },
+                    {
+                        "id":  "id_20250812_2",
+                        "date":  "2025-08-12",
+                        "category":  "取引所",
+                        "astrAmount":  1070.4877,
+                        "astrPriceJpy":  16.35,
+                        "memo":  "少額Claim",
+                        "createdAt":  "2025-08-12T00:00:00.699Z",
+                        "updatedAt":  "2025-08-12T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20250819_3",
+                        "date":  "2025-08-19",
+                        "category":  "その他",
+                        "astrAmount":  259.5586,
+                        "astrPriceJpy":  16.98,
+                        "memo":  "月末調整",
+                        "createdAt":  "2025-08-19T00:00:00.699Z",
+                        "updatedAt":  "2025-08-19T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20250827_4",
+                        "date":  "2025-08-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  689.0485,
+                        "astrPriceJpy":  17.61,
+                        "memo":  "臨時追加",
+                        "createdAt":  "2025-08-27T00:00:00.699Z",
+                        "updatedAt":  "2025-08-27T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20250905_1",
+                        "date":  "2025-09-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  198.8211,
+                        "astrPriceJpy":  16.96,
+                        "memo":  "月末調整",
+                        "createdAt":  "2025-09-05T00:00:00.699Z",
+                        "updatedAt":  "2025-09-05T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20250912_2",
+                        "date":  "2025-09-12",
+                        "category":  "取引所",
+                        "astrAmount":  338.7365,
+                        "astrPriceJpy":  17.58,
+                        "memo":  "臨時追加",
+                        "createdAt":  "2025-09-12T00:00:00.699Z",
+                        "updatedAt":  "2025-09-12T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20250919_3",
+                        "date":  "2025-09-19",
+                        "category":  "その他",
+                        "astrAmount":  207.397,
+                        "astrPriceJpy":  18.22,
+                        "memo":  "移管後",
+                        "createdAt":  "2025-09-19T00:00:00.699Z",
+                        "updatedAt":  "2025-09-19T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20250927_4",
+                        "date":  "2025-09-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  468.1221,
+                        "astrPriceJpy":  18.85,
+                        "memo":  "まとめ受取",
+                        "createdAt":  "2025-09-27T00:00:00.699Z",
+                        "updatedAt":  "2025-09-27T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251005_1",
+                        "date":  "2025-10-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  391.0664,
+                        "astrPriceJpy":  18.4,
+                        "memo":  "移管後",
+                        "createdAt":  "2025-10-05T00:00:00.699Z",
+                        "updatedAt":  "2025-10-05T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251012_2",
+                        "date":  "2025-10-12",
+                        "category":  "取引所",
+                        "astrAmount":  404.9641,
+                        "astrPriceJpy":  19.02,
+                        "memo":  "まとめ受取",
+                        "createdAt":  "2025-10-12T00:00:00.699Z",
+                        "updatedAt":  "2025-10-12T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251019_3",
+                        "date":  "2025-10-19",
+                        "category":  "その他",
+                        "astrAmount":  240.0098,
+                        "astrPriceJpy":  19.66,
+                        "memo":  "定期分",
+                        "createdAt":  "2025-10-19T00:00:00.699Z",
+                        "updatedAt":  "2025-10-19T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251027_4",
+                        "date":  "2025-10-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  557.5964,
+                        "astrPriceJpy":  20.28,
+                        "memo":  "週次Claim",
+                        "createdAt":  "2025-10-27T00:00:00.699Z",
+                        "updatedAt":  "2025-10-27T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251105_1",
+                        "date":  "2025-11-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  274.7353,
+                        "astrPriceJpy":  21.35,
+                        "memo":  "定期分",
+                        "createdAt":  "2025-11-05T00:00:00.699Z",
+                        "updatedAt":  "2025-11-05T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251112_2",
+                        "date":  "2025-11-12",
+                        "category":  "取引所",
+                        "astrAmount":  473.8812,
+                        "astrPriceJpy":  21.98,
+                        "memo":  "週次Claim",
+                        "createdAt":  "2025-11-12T00:00:00.699Z",
+                        "updatedAt":  "2025-11-12T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251119_3",
+                        "date":  "2025-11-19",
+                        "category":  "その他",
+                        "astrAmount":  273.597,
+                        "astrPriceJpy":  22.62,
+                        "memo":  "手動確認",
+                        "createdAt":  "2025-11-19T00:00:00.699Z",
+                        "updatedAt":  "2025-11-19T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251127_4",
+                        "date":  "2025-11-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  650.6386,
+                        "astrPriceJpy":  23.24,
+                        "memo":  "キャンペーン",
+                        "createdAt":  "2025-11-27T00:00:00.699Z",
+                        "updatedAt":  "2025-11-27T00:25:00.699Z"
+                    },
+                    {
+                        "id":  "id_20251205_1",
+                        "date":  "2025-12-05",
+                        "category":  "dAppStaking",
+                        "astrAmount":  330.4871,
+                        "astrPriceJpy":  23,
+                        "memo":  "手動確認",
+                        "createdAt":  "2025-12-05T00:00:00.700Z",
+                        "updatedAt":  "2025-12-05T00:25:00.700Z"
+                    },
+                    {
+                        "id":  "id_20251212_2",
+                        "date":  "2025-12-12",
+                        "category":  "取引所",
+                        "astrAmount":  1211.0712,
+                        "astrPriceJpy":  23.62,
+                        "memo":  "キャンペーン",
+                        "createdAt":  "2025-12-12T00:00:00.700Z",
+                        "updatedAt":  "2025-12-12T00:25:00.700Z"
+                    },
+                    {
+                        "id":  "id_20251219_3",
+                        "date":  "2025-12-19",
+                        "category":  "その他",
+                        "astrAmount":  318.8772,
+                        "astrPriceJpy":  24.26,
+                        "memo":  "高単価日",
+                        "createdAt":  "2025-12-19T00:00:00.700Z",
+                        "updatedAt":  "2025-12-19T00:25:00.700Z"
+                    },
+                    {
+                        "id":  "id_20251227_4",
+                        "date":  "2025-12-27",
+                        "category":  "dAppStaking",
+                        "astrAmount":  786.4946,
+                        "astrPriceJpy":  24.88,
+                        "memo":  "少額Claim",
+                        "createdAt":  "2025-12-27T00:00:00.700Z",
+                        "updatedAt":  "2025-12-27T00:25:00.700Z"
+                    }
+                ],
+    "totals":  {
+                   "totalCount":  48,
+                   "totalAstr":  19293.9823,
+                   "totalRewardJPY":  370837.5393,
+                   "categoryRewardJPYTotals":  {
+                                                   "取引所":  124359.035,
+                                                   "その他":  49249.6333,
+                                                   "dAppStaking":  197228.871
+                                               },
+                   "weightedAverageAstrPriceJpy":  19.220373
+               }
+}
